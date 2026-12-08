@@ -84,6 +84,11 @@ To run all the checks (*.check.ts)
 pnpm check
 ```
 
+To run lint (Oxlint)
+```bash
+pnpm lint
+```
+
 ## Update dependencies
 
 See https://v2.tauri.app/develop/updating-dependencies/

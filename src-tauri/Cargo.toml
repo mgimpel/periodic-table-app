@@ -9,7 +9,6 @@ version = "0.9.3"
 description = "Periodic Table App"
 authors = ["Marc Gimpel <mgimpel@gmail.com>"]
 license = "BSD-3-Clause"
-license-file = "../LICENSE"
 edition = "2024"
 readme = "../README.md"
 homepage = "https://www.gimpel.org/periodic-table-app"
