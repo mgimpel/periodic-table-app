@@ -61,6 +61,7 @@ export default defineConfig(() => ({
   // Vitest configuration: render hook/component tests into a DOM.
   test: {
     environment: "jsdom",
+    pool: 'vmThreads', // environment per worker, fresh window per file
     globals: true,
     // Register jest-dom matchers once for every test file.
     setupFiles: ["./src/test-setup.ts"],
